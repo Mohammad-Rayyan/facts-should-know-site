@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /facts-should-know-site/go/
+Disallow: /go/
 
-Sitemap: https://mohammad-rayyan.github.io/facts-should-know-site/sitemap.xml
+Sitemap: https://factsshouldknow.com/sitemap.xml
