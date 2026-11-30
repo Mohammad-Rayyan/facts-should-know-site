@@ -84,6 +84,14 @@ p { margin: 0 0 1.1em; }
 .sources ul { padding-left: 1.2rem; margin: 0.5rem 0 0; }
 .sources li { overflow-wrap: anywhere; }
 
+/* The Short on an article: the box has the player's shape before anything loads, so nothing moves when it does. */
+.short-embed { position: relative; width: 100%; max-width: 20rem; aspect-ratio: 9 / 16; margin: 1.5rem 0 0.75rem; background: #000; border-radius: 0.75rem; overflow: hidden; }
+.short-embed a, .short-embed img, .short-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.short-embed img { object-fit: cover; }
+.short-play { position: absolute; left: 50%; top: 50%; width: 4rem; height: 4rem; margin: -2rem 0 0 -2rem; border-radius: 50%; background: rgba(0, 0, 0, 0.6); }
+.short-play::after { content: ""; position: absolute; left: 1.6rem; top: 1.2rem; border-style: solid; border-width: 0.8rem 0 0.8rem 1.3rem; border-color: transparent transparent transparent #fff; }
+.short-embed a:hover .short-play, .short-embed a:focus-visible .short-play { background: rgba(0, 0, 0, 0.8); }
+
 .group + .group { margin-top: 2rem; }
 .rec { padding: 0.9rem 0; border-top: 1px solid var(--rule); }
 .rec:first-of-type { border-top: 0; }
