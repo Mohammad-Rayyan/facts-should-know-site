@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Returning to the dashboard</title></head>
+<body><p id="m">This page finishes a sign-in for the site owner. Nothing to see here.</p>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  if (!q.get("state") || !(q.get("code") || q.get("error"))) return;
+  document.getElementById("m").textContent = "Returning to the dashboard...";
+  location.replace("http://localhost:3210/dashboard/accounts/oauth/facebook/callback" + location.search);
+})();
+</script></body></html>
