@@ -5,7 +5,23 @@
   <link>https://factsshouldknow.com/</link>
   <description>Short, sourced explainers on surprising facts from Facts Should Know.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 05 Dec 2026 01:15:02 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 00:40:45 GMT</lastBuildDate>
+  <item>
+    <title>The Riemann hypothesis has a US$1 million prize and remains unproven since 1859</title>
+    <link>https://factsshouldknow.com/blog/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven/</link>
+    <guid isPermaLink="true">https://factsshouldknow.com/blog/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven/</guid>
+    <pubDate>Sun, 06 Dec 2026 00:40:45 GMT</pubDate>
+    <description>The Riemann hypothesis, stated by Riemann in 1859, is a US$1 million Millennium Prize Problem. It has been neither proven nor disproven.</description>
+    <enclosure url="https://factsshouldknow.com/img/pin/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven.jpg" length="107354" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Radiocarbon dating suggests Greenland sharks can live for centuries</title>
+    <link>https://factsshouldknow.com/blog/radiocarbon-dating-suggests-greenland-sharks-can-live-for-centuries/</link>
+    <guid isPermaLink="true">https://factsshouldknow.com/blog/radiocarbon-dating-suggests-greenland-sharks-can-live-for-centuries/</guid>
+    <pubDate>Sat, 05 Dec 2026 01:50:03 GMT</pubDate>
+    <description>A 2016 Science study dated eye-lens tissue from 28 Greenland sharks. The largest was estimated at 392 years, give or take 120.</description>
+    <enclosure url="https://factsshouldknow.com/img/pin/radiocarbon-dating-suggests-greenland-sharks-can-live-for-centuries.jpg" length="115555" type="image/jpeg"/>
+  </item>
   <item>
     <title>Elephant seals at sea sleep only about 2 hours a day, in short naps while diving</title>
     <link>https://factsshouldknow.com/blog/elephant-seals-at-sea-sleep-only-about-2-hours-a-day-in-short-naps/</link>
@@ -87,14 +103,6 @@
     <enclosure url="https://factsshouldknow.com/img/pin/the-panama-canals-pacific-entrance-lies-east-of-its-atlantic-entrance.jpg" length="101807" type="image/jpeg"/>
   </item>
   <item>
-    <title>The Riemann hypothesis has a US$1 million prize and remains unproven since 1859</title>
-    <link>https://factsshouldknow.com/blog/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven/</link>
-    <guid isPermaLink="true">https://factsshouldknow.com/blog/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven/</guid>
-    <pubDate>Mon, 30 Nov 2026 01:10:03 GMT</pubDate>
-    <description>The Riemann hypothesis, stated by Riemann in 1859, is a US$1 million Millennium Prize Problem. It has been neither proven nor disproven.</description>
-    <enclosure url="https://factsshouldknow.com/img/pin/the-riemann-hypothesis-has-a-us-1-million-prize-and-remains-unproven.jpg" length="107354" type="image/jpeg"/>
-  </item>
-  <item>
     <title>Whales evolved from land mammals; Pakicetus walked on four legs about 50 million years ago</title>
     <link>https://factsshouldknow.com/blog/whales-evolved-from-land-mammals-pakicetus-walked-on-four-legs-about/</link>
     <guid isPermaLink="true">https://factsshouldknow.com/blog/whales-evolved-from-land-mammals-pakicetus-walked-on-four-legs-about/</guid>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 23 Nov 2026 17:35:47 GMT</pubDate>
     <description>The Eiffel Tower&apos;s iron expands in hot weather and can add up to about 15 cm in height. Here is where the figure comes from and what limits it.</description>
     <enclosure url="https://factsshouldknow.com/img/pin/the-eiffel-tower-grows-6-inches-taller-in-summer-heat.jpg" length="98876" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Ada Lovelace published an algorithm for Babbage&apos;s Analytical Engine in 1843</title>
-    <link>https://factsshouldknow.com/blog/ada-lovelace-published-an-algorithm-for-babbages-analytical-engine-in/</link>
-    <guid isPermaLink="true">https://factsshouldknow.com/blog/ada-lovelace-published-an-algorithm-for-babbages-analytical-engine-in/</guid>
-    <pubDate>Mon, 23 Nov 2026 13:00:03 GMT</pubDate>
-    <description>Ada Lovelace&apos;s 1843 notes on Babbage&apos;s Analytical Engine included a method for Bernoulli numbers. Why it is called the first program, and why that is…</description>
-    <enclosure url="https://factsshouldknow.com/img/pin/ada-lovelace-published-an-algorithm-for-babbages-analytical-engine-in.jpg" length="142779" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
