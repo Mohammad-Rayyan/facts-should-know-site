@@ -5,14 +5,30 @@
   <link>https://factsshouldknow.com/</link>
   <description>Short, sourced explainers on surprising facts from Facts Should Know.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:05:43 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 00:01:02 GMT</lastBuildDate>
+  <item>
+    <title>Apollo 12 astronauts walked to a probe that landed on the Moon 2.5 years earlier</title>
+    <link>https://factsshouldknow.com/blog/apollo-12-astronauts-walked-to-a-probe-that-landed-on-the-moon-2-5/</link>
+    <guid isPermaLink="true">https://factsshouldknow.com/blog/apollo-12-astronauts-walked-to-a-probe-that-landed-on-the-moon-2-5/</guid>
+    <pubDate>Sat, 19 Dec 2026 00:01:02 GMT</pubDate>
+    <description>In 1969 Apollo 12 astronauts landed about 180 metres from Surveyor 3, a spacecraft on the Moon since 1967, and brought back its TV camera.</description>
+    <enclosure url="https://factsshouldknow.com/img/pin/apollo-12-astronauts-walked-to-a-probe-that-landed-on-the-moon-2-5.jpg" length="138433" type="image/jpeg"/>
+  </item>
   <item>
     <title>Luke Aikins jumped from 25,000 ft without a parachute into a net in California in 2016</title>
     <link>https://factsshouldknow.com/blog/luke-aikins-jumped-from-25-000-ft-without-a-parachute-into-a-net-in/</link>
     <guid isPermaLink="true">https://factsshouldknow.com/blog/luke-aikins-jumped-from-25-000-ft-without-a-parachute-into-a-net-in/</guid>
-    <pubDate>Fri, 18 Dec 2026 00:05:43 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 21:05:04 GMT</pubDate>
     <description>In 2016 skydiver Luke Aikins jumped from about 7,600 m with no parachute and landed in a net near Simi Valley, California. Here are the facts.</description>
     <enclosure url="https://factsshouldknow.com/img/pin/luke-aikins-jumped-from-25-000-ft-without-a-parachute-into-a-net-in.jpg" length="110961" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>A snailfish filmed at 8,336 m in 2022 is the deepest fish ever recorded</title>
+    <link>https://factsshouldknow.com/blog/a-snailfish-filmed-at-8-336-m-in-2022-is-the-deepest-fish-ever/</link>
+    <guid isPermaLink="true">https://factsshouldknow.com/blog/a-snailfish-filmed-at-8-336-m-in-2022-is-the-deepest-fish-ever/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:30:03 GMT</pubDate>
+    <description>A young snailfish filmed 8,336 metres down off Japan in 2022 is the deepest fish ever recorded, 158 metres below the previous record.</description>
+    <enclosure url="https://factsshouldknow.com/img/pin/a-snailfish-filmed-at-8-336-m-in-2022-is-the-deepest-fish-ever.jpg" length="139741" type="image/jpeg"/>
   </item>
   <item>
     <title>Antarctic icefish have clear, almost colourless blood with no haemoglobin</title>
@@ -149,22 +165,6 @@
     <pubDate>Wed, 09 Dec 2026 15:51:22 GMT</pubDate>
     <description>The X at the end of some ISBN-10 numbers is a check digit worth 10, produced by a modulo-11 sum. ISBN-13 uses modulo 10, so it never ends in X.</description>
     <enclosure url="https://factsshouldknow.com/img/pin/an-old-10-digit-isbn-can-end-in-the-letter-x-which-stands-for-the.jpg" length="139917" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>The Cutty Sark was reportedly clocked at about 17 knots under sail</title>
-    <link>https://factsshouldknow.com/blog/the-cutty-sark-was-reportedly-clocked-at-about-17-knots-under-sail/</link>
-    <guid isPermaLink="true">https://factsshouldknow.com/blog/the-cutty-sark-was-reportedly-clocked-at-about-17-knots-under-sail/</guid>
-    <pubDate>Wed, 09 Dec 2026 00:35:52 GMT</pubDate>
-    <description>Cutty Sark, launched in 1869, was reportedly capable of about 17 knots under sail. Here is what that figure means, and what it does not.</description>
-    <enclosure url="https://factsshouldknow.com/img/pin/the-cutty-sark-was-reportedly-clocked-at-about-17-knots-under-sail.jpg" length="104188" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Ansel Adams worked out the Moonrise exposure from the Moon&apos;s luminance</title>
-    <link>https://factsshouldknow.com/blog/ansel-adams-worked-out-the-moonrise-exposure-from-the-moons-luminance/</link>
-    <guid isPermaLink="true">https://factsshouldknow.com/blog/ansel-adams-worked-out-the-moonrise-exposure-from-the-moons-luminance/</guid>
-    <pubDate>Tue, 08 Dec 2026 00:35:53 GMT</pubDate>
-    <description>Ansel Adams could not find his meter at Hernandez in 1941, so he worked out the Moonrise exposure from the Moon&apos;s remembered luminance.</description>
-    <enclosure url="https://factsshouldknow.com/img/pin/ansel-adams-worked-out-the-moonrise-exposure-from-the-moons-luminance.jpg" length="112659" type="image/jpeg"/>
   </item>
 </channel>
 </rss>
